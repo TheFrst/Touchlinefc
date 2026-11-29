@@ -1,0 +1,12 @@
+# Keeps team files off the public site (SECURITY.md checks 13 and 14). Nothing is deleted: the files stay in the repo.
+exclude:
+  - NOTES.md
+  - CLAUDE.md
+  - patches
+  - previews
+  - backup
+  - .claude
+  - index-downloads-copy.html
+  - live-20261126-0718.html
+  - "*.bak"
+  - "*.tsv"
